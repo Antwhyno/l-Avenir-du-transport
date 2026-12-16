@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les voitures électriques sont-elles vraiment une solution au réchauffement climatique ?</title>
+  <meta name="description" content="Dossier complet, chiffré et interactif basé sur les données de l'ADEME, l'ICCT, l'AIE, Citepa et Ember : cycle de vie, mix électrique, limites des batteries et solutions concrètes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- ====================================================================
+       STICKY EDITORIAL HEADER
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Climat · Mobilité</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">
+        Menu
+      </button>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#synthese">Synthèse</a></li>
+          <li><a href="#enjeux">01 · Transports</a></li>
+          <li><a href="#acv">02 · Cycle de vie</a></li>
+          <li><a href="#mix">03 · Mix électrique</a></li>
+          <li><a href="#limites">04 · Limites</a></li>
+          <li><a href="#solutions">05 · Solutions</a></li>
+          <li><a href="#simulateur" class="nav-cta">Simulateur</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================================================================
+         HERO SECTION
+         ================================================================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div class="eyebrow">Dossier d'analyse climatique · Sources ADEME · ICCT · AIE · Citepa · Ember</div>
+          <h1>
+            Les voitures électriques sont-elles <em>vraiment</em> une solution au réchauffement climatique ?
+          </h1>
+          <p class="hero-subtitle">
+            Entre promesse de « zéro émission à l'échappement » et critiques sur le poids des batteries ou la provenance de l'électricité, le débat se polarise souvent. Voici une réponse organisée, appuyée sur les analyses de cycle de vie les plus récentes, et les leviers concrets pour réussir la transition.
+          </p>
+          <div class="hero-actions">
+            <a href="#synthese" class="btn btn--primary">Lire la réponse organisée →</a>
+            <a href="#acv" class="btn btn--ghost">Explorer les graphiques interactifs</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="images/hero-ev.jpg"
+            alt="Voiture électrique compacte circulant sur une route européenne entourée de collines verdoyantes avec des éoliennes au loin"
+            width="1600"
+            height="900"
+          />
+          <div class="hero-media-scrim" aria-hidden="true"></div>
+
+          <div class="hero-kpi-strip">
+            <div class="hero-kpi">
+              <div class="hero-kpi-value">−73 %</div>
+              <div class="hero-kpi-label">d'émissions de gaz à effet de serre sur le cycle de vie en Europe face à une voiture essence</div>
+              <div class="hero-kpi-source">Source : ICCT, étude Europe 2025</div>
+            </div>
+            <div class="hero-kpi">
+              <div class="hero-kpi-value">2 à 3×</div>
+              <div class="hero-kpi-label">moins de CO₂ sur toute sa durée de vie en France grâce à une électricité bas carbone</div>
+              <div class="hero-kpi-source">Source : ADEME, Avis Véhicule Électrique</div>
+            </div>
+            <div class="hero-kpi">
+              <div class="hero-kpi-value">17 000 km</div>
+              <div class="hero-kpi-label">de conduite suffisent en moyenne en Europe pour rembourser la « dette carbone » de fabrication</div>
+              <div class="hero-kpi-source">Source : ICCT 2025 (15k–70k km selon gabarit, ADEME)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 00 — RÉPONSE ORGANISÉE À LA PROBLÉMATIQUE
+         ================================================================== -->
+    <section class="section" id="synthese">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Réponse organisée à la problématique</div>
+          <h2>Oui, mais pas à n'importe quel prix — ni toute seule.</h2>
+          <p class="section-lead">
+            Pour répondre rigoureusement à la question, il faut dépasser le simple « pour ou contre ». Les données scientifiques convergent vers une réponse en trois temps : un bénéfice climatique majeur, des limites réelles à maîtriser, et des conditions précises de réussite.
+          </p>
+        </div>
+
+        <div class="verdict-banner reveal">
+          <div class="verdict-badge" aria-hidden="true">≈</div>
+          <div>
+            <h3>La thèse centrale : une solution <em>nécessaire</em>, mais <em>non suffisante</em></h3>
+            <p>
+              Remplacer les moteurs thermiques par des moteurs électriques est indispensable pour décarboner le secteur le plus émetteur de France (les transports). Toutefois, la voiture électrique n'est jamais « zéro carbone » : son efficacité climatique dépend du <strong>mix électrique</strong>, du <strong>poids du véhicule</strong>, du <strong>recyclage des batteries</strong> et de notre capacité à réduire la place de la voiture individuelle.
+            </p>
+          </div>
+        </div>
+
+        <div class="synthesis-grid">
+          <article class="pillar-card reveal">
+            <span class="pillar-tag pillar-tag--yes">1 · Ce qui fonctionne</span>
+            <h3>Un gain climatique massif sur la durée</h3>
+            <p>
+              Contrairement aux idées reçues, même en incluant la fabrication de la batterie, la voiture électrique l'emporte largement sur l'essence et le diesel dès les premières années d'usage.
+            </p>
+            <ul class="pillar-points">
+              <li><strong>Rendement moteur supérieur</strong> (~80 % contre ~25–35 % pour un moteur thermique).</li>
+              <li><strong>Aucune émission directe</strong> de CO₂ à l'échappement lors du roulage.</li>
+              <li><strong>Bilan amélioré dans le temps</strong> à mesure que le réseau électrique se décarbone.</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card pillar-card--warn reveal">
+            <span class="pillar-tag pillar-tag--but">2 · Les limites réelles</span>
+            <h3>Une dette carbone et matérielle à surveiller</h3>
+            <p>
+              L'électrification déplace une partie de l'impact environnemental vers l'amont (mines, usines, production d'électricité) et peut perdre son avantage en cas d'excès.
+            </p>
+            <ul class="pillar-points">
+              <li><strong>Fabrication ~2× plus carbonée</strong> à 0 km (la batterie pèse 45–50 % de ce total).</li>
+              <li><strong>Dépendance au mix électrique</strong> : 10 à 14× plus d'émissions par kWh en Pologne qu'en France.</li>
+              <li><strong>Dérive des SUV lourds</strong> : grosses batteries = plus de lithium, cobalt, nickel et d'énergie.</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card pillar-card--blue reveal">
+            <span class="pillar-tag pillar-tag--how">3 · Les conditions de succès</span>
+            <h3>Vers une mobilité vraiment décarbonée</h3>
+            <p>
+              La voiture électrique devient une véritable arme climatique lorsqu'elle s'inscrit dans une stratégie globale de sobriété et d'économie circulaire.
+            </p>
+            <ul class="pillar-points">
+              <li><strong>Sobriété des gabarits</strong> : privilégier des véhicules compacts et des batteries &lt; 60 kWh.</li>
+              <li><strong>Report modal prioritaire</strong> : train, transports collectifs, vélo et covoiturage.</li>
+              <li><strong>Industrie circulaire</strong> : gigafactories bas carbone, recyclage et seconde vie des batteries.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="roadmap reveal" aria-label="Plan détaillé du dossier">
+          <div class="roadmap-title">Organisation de l'analyse en 5 sous-thèmes</div>
+          <div class="roadmap-grid">
+            <a href="#enjeux" class="roadmap-item">
+              <span class="roadmap-num">01 / ENJEUX</span>
+              <span class="roadmap-name">Le poids des transports dans le climat</span>
+            </a>
+            <a href="#acv" class="roadmap-item">
+              <span class="roadmap-num">02 / CYCLE DE VIE</span>
+              <span class="roadmap-name">Dette carbone & courbe d'amortissement</span>
+            </a>
+            <a href="#mix" class="roadmap-item">
+              <span class="roadmap-num">03 / ÉNERGIE</span>
+              <span class="roadmap-name">Le rôle décisif du mix électrique</span>
+            </a>
+            <a href="#limites" class="roadmap-item">
+              <span class="roadmap-num">04 / LIMITES</span>
+              <span class="roadmap-name">Batteries, métaux critiques & piège SUV</span>
+            </a>
+            <a href="#solutions" class="roadmap-item">
+              <span class="roadmap-num">05 / SOLUTIONS</span>
+              <span class="roadmap-name">5 leviers d'action & simulateur</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SOUS-THÈME 01 — POURQUOI LES TRANSPORTS SONT AU CŒUR DU PROBLÈME
+         ================================================================== -->
+    <section class="section section--alt" id="enjeux">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-tag">
+            <span class="chapter-num">Sous-thème 01</span>
+            <span>Le constat initial</span>
+          </div>
+          <h2>Pourquoi s'attaquer d'abord à la voiture particulière ?</h2>
+          <p class="section-lead">
+            En France comme dans le reste de l'Europe, les transports sont le premier poste d'émissions de gaz à effet de serre — et le seul secteur dont les émissions peinent structurellement à baisser depuis 1990.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <div class="data-card reveal">
+            <div class="data-card-header">
+              <div>
+                <h3>Répartition des émissions de GES en France</h3>
+                <p class="data-card-sub">Survolez ou cliquez sur un secteur pour explorer sa part dans le bilan national (hors puits de carbone UTCATF).</p>
+              </div>
+            </div>
+
+            <div class="donut-layout">
+              <div class="chart-wrap">
+                <svg id="sectorDonutChart" class="chart-svg" viewBox="0 0 240 240" role="img" aria-label="Graphique en anneau de la répartition des émissions de gaz à effet de serre en France"></svg>
+              </div>
+              <div class="donut-list" id="sectorDonutList"></div>
+            </div>
+
+            <div class="source-caption">
+              <span>Sources : Citepa (inventaire national) &amp; SDES, Ministère de la Transition écologique (2024–2025)</span>
+              <span>Total transports ≈ 123 Mt CO₂e/an</span>
+            </div>
+          </div>
+
+          <div class="stat-stack reveal">
+            <div class="stat-row">
+              <div class="stat-big">34 %</div>
+              <div>
+                <h4>Premier secteur émetteur en France</h4>
+                <p>Le secteur des transports représente un tiers des émissions nationales de gaz à effet de serre, loin devant l'agriculture ou l'industrie.</p>
+              </div>
+            </div>
+
+            <div class="stat-row">
+              <div class="stat-big">94 %</div>
+              <div>
+                <h4>La domination absolue du transport routier</h4>
+                <p>L'immense majorité des émissions du transport provient de la route (voitures, utilitaires, poids lourds et cars), alimentée par le pétrole.</p>
+              </div>
+            </div>
+
+            <div class="stat-row">
+              <div class="stat-big">55 %</div>
+              <div>
+                <h4>La part des seules voitures particulières</h4>
+                <p>À elles seules, nos voitures personnelles génèrent plus de la moitié des rejets du transport — soit près de <strong>19 % des émissions totales</strong> de la France.</p>
+              </div>
+            </div>
+
+            <div class="stat-row">
+              <div class="stat-big stat-big--emerald">2035</div>
+              <div>
+                <h4>Un cap européen pour sortir du moteur thermique</h4>
+                <p>Face à cette inertie, l'Union européenne vise la fin de la vente de voitures neuves émettrices de CO₂ à l'échappement, rendant l'électrification incontournable.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SOUS-THÈME 02 — ANALYSE DU CYCLE DE VIE & DETTE CARBONE
+         ================================================================== -->
+    <section class="section" id="acv">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-tag">
+            <span class="chapter-num">Sous-thème 02</span>
+            <span>Du berceau à la tombe</span>
+          </div>
+          <h2>L'Analyse du Cycle de Vie : comprendre la « dette carbone »</h2>
+          <p class="section-lead">
+            Comparer les voitures uniquement à l'échappement est trompeur. Une analyse scientifique (ACV) additionne <strong>la fabrication du véhicule et de sa batterie</strong>, <strong>l'énergie consommée sur 200 000 km</strong> et <strong>la fin de vie</strong>.
+          </p>
+        </div>
+
+        <div class="data-card reveal">
+          <div class="data-card-header">
+            <div>
+              <h3>Émissions cumulées de CO₂ de 0 à 200 000 km</h3>
+              <p class="data-card-sub">
+                Choisissez un pays pour observer comment le mix électrique déplace le <strong>point d'amortissement de la dette carbone</strong>. Passez la souris sur le graphique pour lire les valeurs exactes.
+              </p>
+            </div>
+
+            <div class="control-bar" id="countryMixTabs" role="tablist" aria-label="Choix du pays pour le mix électrique">
+              <button class="pill-btn active" data-country="france" role="tab" aria-selected="true">France</button>
+              <button class="pill-btn" data-country="eu" role="tab" aria-selected="false">Moyenne UE-27</button>
+              <button class="pill-btn" data-country="germany" role="tab" aria-selected="false">Allemagne</button>
+              <button class="pill-btn" data-country="poland" role="tab" aria-selected="false">Pologne</button>
+            </div>
+          </div>
+
+          <div class="chart-legend" aria-label="Légende des courbes">
+            <span class="legend-item">
+              <span class="legend-swatch" style="background: #C85A32;"></span>
+              Voiture essence moyenne (fabrication + carburant)
+            </span>
+            <span class="legend-item">
+              <span class="legend-swatch" style="background: #16795A;"></span>
+              Citadine électrique sobre (~45 kWh)
+            </span>
+            <span class="legend-item">
+              <span class="legend-swatch" style="background: #2A628F;"></span>
+              Grand SUV électrique (~85 kWh)
+            </span>
+          </div>
+
+          <div class="chart-wrap" id="lcaChartContainer">
+            <svg id="lcaLineChart" class="chart-svg" viewBox="0 0 880 390" role="img" aria-label="Courbes d'émissions cumulées de CO2 selon le kilométrage"></svg>
+            <div class="chart-tooltip" id="lcaTooltip" aria-hidden="true"></div>
+          </div>
+
+          <div class="breakeven-bar" id="lcaMetrics">
+            <div class="breakeven-box">
+              <span>Amortissement citadine VE</span>
+              <strong class="good" id="metricCompactPayback">—</strong>
+            </div>
+            <div class="breakeven-box">
+              <span>Amortissement SUV électrique</span>
+              <strong id="metricSuvPayback">—</strong>
+            </div>
+            <div class="breakeven-box">
+              <span>CO₂ économisé à 200 000 km (citadine)</span>
+              <strong class="good" id="metricSavedCo2">—</strong>
+            </div>
+          </div>
+
+          <div class="source-caption">
+            <span>Modélisation basée sur les ordres de grandeur ADEME (ACV 2022–2025), ICCT Europe (2025) &amp; intensités électriques Ember/AEE</span>
+            <span>Hypothèses : citadine 15 kWh/100 km · SUV 22 kWh/100 km · essence ~205 gCO₂e/km amont+aval</span>
+          </div>
+        </div>
+
+        <!-- ICCT 2025 Highlight Box -->
+        <div class="split-grid" style="margin-top: 32px;">
+          <div class="data-card reveal">
+            <div class="data-card-header" style="margin-bottom: 18px;">
+              <div>
+                <h3>Bilan moyen européen ICCT (2025)</h3>
+                <p class="data-card-sub">Émissions sur le cycle de vie complet (gCO₂e / km) pour une voiture vendue en 2025 sur le mix projeté de l'UE (2025–2044).</p>
+              </div>
+            </div>
+            <div class="bar-list" id="icctBars"></div>
+            <div class="source-caption">
+              <span>Source : International Council on Clean Transportation (ICCT), étude Europe 2025</span>
+            </div>
+          </div>
+
+          <div class="data-card reveal" style="background: var(--bg-sage); border-color: rgba(22, 121, 90, 0.22);">
+            <span class="eyebrow" style="margin-bottom: 10px;">Ce qu'il faut retenir de l'ACV</span>
+            <h3 style="margin-bottom: 14px;">La fabrication pèse au départ, l'usage fait toute la différence</h3>
+            <p style="color: var(--ink-secondary); margin: 0 0 14px;">
+              À la sortie d'usine (0 km), une voiture électrique démarre avec un handicap : sa fabrication émet <strong>environ 40 % à 100 % de CO₂ en plus</strong> qu'une voiture thermique comparable, principalement à cause de l'énergie nécessaire pour produire les cellules de la batterie.
+            </p>
+            <p style="color: var(--ink-secondary); margin: 0 0 14px;">
+              Mais une voiture thermique brûle des carburants fossiles <strong>à chaque kilomètre parcouru</strong> (~80 % de son empreinte totale provient de l'usage). Une fois le seuil de <strong>15 000 à 25 000 km</strong> franchi pour une citadine en France, l'écart ne cesse de se creuser en faveur de l'électrique.
+            </p>
+            <p style="color: var(--ink-primary); font-weight: 600; margin: 0;">
+              Un point clé : plus une voiture électrique dure longtemps (15 ans / 200 000+ km), plus sa dette carbone initiale devient marginale.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SOUS-THÈME 03 — LE RÔLE DÉCISIF DU MIX ÉLECTRIQUE
+         ================================================================== -->
+    <section class="section section--alt" id="mix">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-tag">
+            <span class="chapter-num">Sous-thème 03</span>
+            <span>Géographie du carbone</span>
+          </div>
+          <h2>Une voiture électrique est aussi propre que son électricité</h2>
+          <p class="section-lead">
+            L'électricité n'est pas une source d'énergie, c'est un vecteur. Selon qu'elle est produite par du nucléaire, de l'hydraulique, de l'éolien ou des centrales à charbon, l'empreinte d'un même kilomètre varie du simple au quatorzuple.
+          </p>
+        </div>
+
+        <div class="split-grid--reverse split-grid">
+          <figure class="editorial-figure reveal">
+            <img
+              src="images/energy-mix.jpg"
+              alt="Station de recharge solaire moderne en bois dans un parc urbain européen ensoleillé"
+              width="1600"
+              height="900"
+            />
+            <figcaption>
+              <strong>Décarboner la prise autant que le véhicule :</strong> en Europe, la baisse continue de l'intensité carbone du réseau (~210 gCO₂e/kWh en moyenne UE-27 en 2024–2025) améliore automatiquement le bilan des véhicules électriques déjà en circulation.
+            </figcaption>
+          </figure>
+
+          <div class="data-card reveal">
+            <div class="data-card-header">
+              <div>
+                <h3>Intensité carbone par pays (2024–2025)</h3>
+                <p class="data-card-sub">Basculez la vue pour traduire le mix électrique national en coût carbone direct au kilomètre roulé.</p>
+              </div>
+              <div class="control-bar" id="mixMetricToggle" role="tablist" aria-label="Métrique du graphique mix électrique">
+                <button class="pill-btn active" data-mode="kwh" role="tab" aria-selected="true">gCO₂e / kWh</button>
+                <button class="pill-btn" data-mode="km" role="tab" aria-selected="false">gCO₂e / km (usage)</button>
+              </div>
+            </div>
+
+            <div class="bar-list" id="countryMixBars"></div>
+
+            <div class="source-caption">
+              <span>Sources : Ember, Agence Européenne pour l'Environnement (AEE), RTE (France ≈ 20 g direct / 41 g ACV)</span>
+              <span>Calcul usage : 16 kWh / 100 km (pertes de charge incluses)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SOUS-THÈME 04 — BATTERIES, MÉTAUX CRITIQUES & PIÈGE DES SUV
+         ================================================================== -->
+    <section class="section" id="limites">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-tag">
+            <span class="chapter-num">Sous-thème 04</span>
+            <span>Les angles morts</span>
+          </div>
+          <h2>Batteries, métaux critiques et piège de l'obésité automobile</h2>
+          <p class="section-lead">
+            Présenter la voiture électrique comme « écologique par nature » masque quatre défis environnementaux et industriels majeurs qu'il faut affronter lucidement.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <figure class="editorial-figure reveal">
+            <img
+              src="images/battery-lifecycle.jpg"
+              alt="Illustration éditoriale d'un module de batterie lithium-ion et de son cycle circulaire de fabrication et de recyclage"
+              width="1600"
+              height="900"
+            />
+            <figcaption>
+              <strong>Au cœur de l'empreinte :</strong> selon l'ADEME, la batterie représente à elle seule <strong>45 à 50 %</strong> de l'empreinte carbone de fabrication d'un véhicule électrique. Sa taille et son lieu de fabrication sont déterminants.
+            </figcaption>
+          </figure>
+
+          <div class="limits-grid" style="margin-top: 0; grid-template-columns: 1fr;">
+            <article class="limit-card reveal">
+              <div class="limit-card-head">
+                <div class="limit-icon" aria-hidden="true">⛏</div>
+                <span class="limit-metric">Li · Co · Ni · Graphite</span>
+              </div>
+              <h4>Pression sur les métaux critiques et les écosystèmes</h4>
+              <p>
+                L'extraction du lithium (salars sud-américains ou roches australiennes), du cobalt (RDC) et du nickel (Indonésie) consomme d'importants volumes d'eau, d'énergie et pose des enjeux sociaux et géopolitiques majeurs (AIE).
+              </p>
+            </article>
+
+            <article class="limit-card reveal">
+              <div class="limit-card-head">
+                <div class="limit-icon" aria-hidden="true">⚖</div>
+                <span class="limit-metric">Seuil ADEME &lt; 60 kWh</span>
+              </div>
+              <h4>Le paradoxe du poids et la dérive des SUV</h4>
+              <p>
+                L'impact d'une voiture électrique est presque proportionnel à la capacité de sa batterie. Un grand SUV de 2,4 tonnes doté d'une batterie de 90 kWh peut nécessiter jusqu'à <strong>70 000 km</strong> pour amortir sa dette carbone, annulant une partie du gain climatique.
+              </p>
+            </article>
+
+            <article class="limit-card reveal">
+              <div class="limit-card-head">
+                <div class="limit-icon" aria-hidden="true">💨</div>
+                <span class="limit-metric">Particules hors échappement</span>
+              </div>
+              <h4>Usure des pneus et artificialisation urbaine</h4>
+              <p>
+                Si le freinage régénératif réduit les poussières de freins, un véhicule lourd augmente l'abrasion des pneus et des chaussées. Et surtout, une voiture électrique reste une voiture : elle consomme espace public, bitume et congestions.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Visual Comparison Duel: Citadine vs SUV -->
+        <div class="duel-card reveal">
+          <div class="data-card-header" style="margin-bottom: 8px;">
+            <div>
+              <h3>Deux électriques, deux bilans : l'effet décisif du gabarit</h3>
+              <p class="data-card-sub">Pourquoi l'ADEME appelle à plafonner la taille des batteries autour de 45 à 60 kWh pour les usages quotidiens.</p>
+            </div>
+          </div>
+
+          <div class="duel-grid">
+            <div class="duel-col duel-col--good">
+              <span class="pillar-tag pillar-tag--yes">Option sobre recommandée</span>
+              <h4 style="font-size: 1.35rem; margin-top: 10px;">Citadine / Compacte électrique</h4>
+              <ul class="duel-specs">
+                <li><span>Capacité batterie</span><strong>~45 kWh</strong></li>
+                <li><span>Masse moyenne</span><strong>~1 350 kg</strong></li>
+                <li><span>Empreinte fabrication estimée</span><strong>~10,5 t CO₂e</strong></li>
+                <li><span>Consommation réelle</span><strong>~15 kWh / 100 km</strong></li>
+                <li><span>Dette carbone amortie (France)</span><strong style="color: var(--emerald);">≈ 20 000 km</strong></li>
+              </ul>
+            </div>
+
+            <div class="duel-vs" aria-hidden="true">vs.</div>
+
+            <div class="duel-col duel-col--bad">
+              <span class="pillar-tag pillar-tag--but">Dérive contre-productive</span>
+              <h4 style="font-size: 1.35rem; margin-top: 10px;">Grand SUV électrique (600+ km d'autonomie)</h4>
+              <ul class="duel-specs">
+                <li><span>Capacité batterie</span><strong>~85–95 kWh</strong></li>
+                <li><span>Masse moyenne</span><strong>~2 300 kg</strong></li>
+                <li><span>Empreinte fabrication estimée</span><strong>~16 à 18 t CO₂e</strong></li>
+                <li><span>Consommation réelle</span><strong>~22 kWh / 100 km</strong></li>
+                <li><span>Dette carbone amortie (France)</span><strong style="color: var(--terracotta);">≈ 50 000–70 000 km</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SOUS-THÈME 05 — LES SOLUTIONS CONCRÈTES
+         ================================================================== -->
+    <section class="section section--forest" id="solutions">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-tag">
+            <span class="chapter-num">Sous-thème 05</span>
+            <span>Passer à l'action</span>
+          </div>
+          <h2 style="color: #FFFFFF;">5 solutions concrètes pour une mobilité vraiment compatible avec le climat</h2>
+          <p class="section-lead">
+            Pour que l'électrification tienne ses promesses climatiques sans créer de nouveaux problèmes écologiques, il faut combiner innovation technologique, économie circulaire et sobriété des usages.
+          </p>
+        </div>
+
+        <div class="solutions-banner-img reveal">
+          <img
+            src="images/mobility-solutions.jpg"
+            alt="Boulevard européen durable réunissant tramway sur pelouse, pistes cyclables arborées, piétons et petite voiture électrique partagée"
+            width="1600"
+            height="900"
+          />
+          <div class="solutions-banner-caption">
+            <strong>La ville décarbonée est multimodale :</strong> le véhicule électrique léger complète les transports collectifs, le train et le vélo — il ne remplace pas une politique ambitieuse d'aménagement du territoire.
+          </div>
+        </div>
+
+        <div class="solutions-grid">
+          <article class="solution-card reveal">
+            <span class="solution-num">SOLUTION 01 · SOBRIÉTÉ</span>
+            <h3>Alléger les voitures et limiter la taille des batteries</h3>
+            <p>
+              Adapter la batterie aux trajets réels (en moyenne &lt; 40 km/jour) plutôt qu'aux 2 départs en vacances annuels, grâce à un réseau dense de bornes rapides sur autoroute et à une fiscalité au poids (malus masse).
+            </p>
+            <div class="solution-impact">Impact : jusqu'à −40 % d'empreinte fabrication et de métaux critiques (ADEME)</div>
+          </article>
+
+          <article class="solution-card reveal">
+            <span class="solution-num">SOLUTION 02 · REPORT MODAL</span>
+            <h3>Privilégier le vélo, le train, les transports publics et le covoiturage</h3>
+            <p>
+              Le trajet le plus écologique reste celui qui évite la voiture individuelle de 1,5 tonne pour déplacer 70 kg. Développer les pistes cyclables sécurisées, les RER métropolitains et le covoiturage quotidien divise drastiquement les émissions.
+            </p>
+            <div class="solution-impact">Impact : −85 % à −98 % de CO₂ par passager·km en VAE, métro ou TGV (ADEME)</div>
+          </article>
+
+          <article class="solution-card reveal">
+            <span class="solution-num">SOLUTION 03 · ÉNERGIE</span>
+            <h3>Décarboner les réseaux &amp; piloter la recharge (Smart Charging)</h3>
+            <p>
+              Remplacer le charbon et le gaz par des renouvelables et du nucléaire, et programmer la recharge aux heures creuses ou solaires. Avec le <em>Vehicle-to-Grid</em> (V2G), les batteries garées peuvent même stabiliser le réseau électrique.
+            </p>
+            <div class="solution-impact">Impact : −78 % d'émissions ACV avec un mix renouvelable (ICCT 2025)</div>
+          </article>
+
+          <article class="solution-card solution-card--wide reveal">
+            <span class="solution-num">SOLUTION 04 · ÉCONOMIE CIRCULAIRE &amp; INNOVATION</span>
+            <h3>Relocaliser, changer de chimie et recycler les batteries</h3>
+            <p>
+              Produire les cellules dans des gigafactories alimentées en électricité bas carbone en Europe, adopter des chimies sans cobalt ni nickel comme le <strong>LFP (Lithium-Fer-Phosphate)</strong> ou le futur <strong>Sodium-ion</strong>, donner une seconde vie stationnaire aux batteries usagées, puis recycler leurs métaux en boucle fermée.
+            </p>
+            <div class="solution-impact">Impact : −15 à −25 % à la fabrication (ADEME) · −25 % demande primaire Li/Ni et −40 % Co d'ici 2050 grâce au recyclage (AIE)</div>
+          </article>
+
+          <article class="solution-card reveal">
+            <span class="solution-num">SOLUTION 05 · DURABILITÉ</span>
+            <h3>Prolonger la vie, réparer et partager les véhicules</h3>
+            <p>
+              Concevoir des batteries réparables par modules, encourager le rétrofit électrique des véhicules existants, le marché de l'occasion abordable (leasing social) et l'autopartage pour produire moins de voitures neuves.
+            </p>
+            <div class="solution-impact">Impact : diviser par 2 à 4 l'empreinte par voyageur via le partage d'usage</div>
+          </article>
+        </div>
+
+        <!-- Graphique 4: ADEME Impact CO2 Modal Comparison -->
+        <div class="light-island reveal">
+          <div class="data-card-header">
+            <div>
+              <div class="eyebrow" style="margin-bottom: 8px;">Comparatif des modes de déplacement (France)</div>
+              <h3>La voiture électrique face aux autres solutions de mobilité</h3>
+              <p class="data-card-sub">
+                Émissions en <strong>gCO₂e par voyageur et par kilomètre</strong> sur l'ensemble du cycle de vie (construction + usage). La voiture électrique divise l'impact par deux face au thermique, mais reste loin derrière le train, le métro ou le vélo.
+              </p>
+            </div>
+          </div>
+
+          <div class="bar-list" id="ademeModesBars"></div>
+
+          <div class="source-caption">
+            <span>Source : ADEME — Base Empreinte &amp; outil Impact CO₂ (cycle de vie en France, par voyageur·km)</span>
+            <span>Covoiturage thermique à 4 ≈ 35 gCO₂e/voyageur·km</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SIMULATEUR INTERACTIF
+         ================================================================== -->
+    <section class="section section--alt" id="simulateur">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Outil interactif</div>
+          <h2>Calculez l'impact réel de vos trajets annuels</h2>
+          <p class="section-lead">
+            Testez l'effet combiné de la distance, du mix électrique, du gabarit de la voiture et du covoiturage sur votre empreinte carbone annuelle (fabrication amortie sur 200 000 km + usage).
+          </p>
+        </div>
+
+        <div class="simulator-grid">
+          <div class="sim-controls reveal">
+            <div class="field-group">
+              <label for="simKm">
+                <span>Kilométrage annuel parcouru</span>
+                <output id="simKmOut" for="simKm">12 000 km / an</output>
+              </label>
+              <input type="range" id="simKm" min="2000" max="30000" step="1000" value="12000" />
+            </div>
+
+            <div class="field-group">
+              <label for="simCountry">
+                <span>Mix électrique du pays</span>
+                <output id="simMixOut">41 gCO₂e/kWh</output>
+              </label>
+              <select id="simCountry" class="sim-select">
+                <option value="france" selected>France (~41 gCO₂e/kWh ACV)</option>
+                <option value="sweden">Suède (~30 gCO₂e/kWh)</option>
+                <option value="eu">Moyenne UE-27 (~210 gCO₂e/kWh)</option>
+                <option value="germany">Allemagne (~330 gCO₂e/kWh)</option>
+                <option value="poland">Pologne (~560 gCO₂e/kWh)</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="simPassengers">
+                <span>Nombre d'occupants (covoiturage)</span>
+                <output id="simPassOut" for="simPassengers">1 personne (solo)</output>
+              </label>
+              <input type="range" id="simPassengers" min="1" max="4" step="1" value="1" />
+            </div>
+
+            <div class="field-group">
+              <label><span>Gabarit de voiture électrique comparé</span></label>
+              <div class="control-bar" id="simSizeTabs" style="width: 100%; justify-content: space-between;">
+                <button class="pill-btn active" data-size="compact" style="flex: 1;">Citadine sobre (45 kWh)</button>
+                <button class="pill-btn" data-size="suv" style="flex: 1;">Grand SUV (85 kWh)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-results reveal">
+            <div class="sim-headline">
+              <div>
+                <div style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-muted); margin-bottom: 4px;">
+                  Gain annuel de l'électrique face à l'essence
+                </div>
+                <div class="sim-headline-num" id="simSavingPct">−71 %</div>
+              </div>
+              <div class="sim-headline-text" id="simSavingText">
+                Soit <strong>2 040 kg de CO₂e évités chaque année</strong>. Votre dette carbone de fabrication serait amortie en <strong>1,7 an</strong>.
+              </div>
+            </div>
+
+            <div class="bar-list" id="simResultBars"></div>
+
+            <div class="source-caption">
+              <span>Estimation pédagogique ACV (fabrication lissée sur 200 000 km + consommation énergétique)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         CONCLUSION & SOURCES FIABLES
+         ================================================================== -->
+    <section class="section" id="sources">
+      <div class="container">
+        <div class="conclusion-box reveal">
+          <div class="eyebrow">Conclusion générale</div>
+          <h3>En résumé : électrifier, alléger, partager</h3>
+          <p>
+            <strong>Oui, les voitures électriques constituent une solution réelle et scientifiquement prouvée</strong> pour réduire drastiquement les émissions de gaz à effet de serre du transport routier — à condition de ne pas confondre « moins polluant » avec « sans impact ».
+          </p>
+          <p>
+            Remplacer un parc thermique de 38 millions de voitures par 38 millions de lourds SUV électriques ne suffirait pas à respecter l'Accord de Paris ni les limites planétaires en ressources. La véritable réponse climatique suit une hiérarchie claire : <strong>1) éviter ou raccourcir les trajets inutiles</strong>, <strong>2) basculer vers le train, les transports en commun, le vélo et le covoiturage</strong>, et <strong>3) électrifier le reste avec des véhicules légers, durables, recyclables et rechargés à l'électricité bas carbone</strong>.
+          </p>
+        </div>
+
+        <div class="section-header reveal" style="margin-bottom: 28px;">
+          <div class="eyebrow">Transparence &amp; rigueur</div>
+          <h2>Sources scientifiques et institutionnelles</h2>
+          <p class="section-lead">
+            Tous les graphiques, ordres de grandeur et comparaisons présentés sur ce site s'appuient sur des rapports publics de référence.
+          </p>
+        </div>
+
+        <div class="sources-grid reveal">
+          <article class="source-card">
+            <span class="source-org">ADEME · France</span>
+            <h4>Avis sur le véhicule électrique &amp; Impact CO₂</h4>
+            <p>Analyses du cycle de vie (2022–2025), amortissement de la dette carbone (15 000 à 70 000 km), recommandation de batteries &lt; 60 kWh et comparaison des modes de transport.</p>
+          </article>
+
+          <article class="source-card">
+            <span class="source-org">ICCT · Europe</span>
+            <h4>Life-Cycle GHG Emissions of Passenger Cars (2025)</h4>
+            <p>Comparaison ACV européenne actualisée : −73 % d'émissions pour les véhicules électriques face à l'essence (63 vs 235 gCO₂e/km) et remboursement en ~17 000 km.</p>
+          </article>
+
+          <article class="source-card">
+            <span class="source-org">AIE / IEA · International</span>
+            <h4>Global EV Outlook &amp; Critical Minerals</h4>
+            <p>Trajectoires mondiales d'électrification, besoins en lithium, cobalt et nickel, et potentiel du recyclage (−25 % à −40 % de demande primaire d'ici 2050).</p>
+          </article>
+
+          <article class="source-card">
+            <span class="source-org">Citepa &amp; SDES · France</span>
+            <h4>Inventaire national des émissions de GES</h4>
+            <p>Poids du secteur des transports (34 % des émissions françaises, ~123 Mt CO₂e), du transport routier (94 %) et des voitures particulières (55 % du secteur).</p>
+          </article>
+
+          <article class="source-card">
+            <span class="source-org">Ember &amp; AEE (EEA)</span>
+            <h4>European Electricity Review (2024–2025)</h4>
+            <p>Intensités carbone des réseaux électriques européens et mondiaux en gCO₂e/kWh (Suède, France, UE-27, Allemagne, Pologne, États-Unis, Chine).</p>
+          </article>
+
+          <article class="source-card">
+            <span class="source-org">RTE · France</span>
+            <h4>Bilan électrique français &amp; éCO₂mix</h4>
+            <p>Suivi du mix électrique français (~20 gCO₂/kWh en émissions directes, ~41 g en cycle de vie) et modélisation du pilotage de la recharge des véhicules électriques.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: #FFFFFF;">Climat · Mobilité</strong> — Dossier interactif sur la problématique des voitures électriques face au réchauffement climatique.
+      </div>
+      <div style="font-family: var(--font-mono); font-size: 0.75rem;">
+        Données vérifiées · ADEME · ICCT · AIE · Citepa · Ember
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
